@@ -1,0 +1,12 @@
+* text=auto
+*.sh text eol=lf
+*.cu text eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+
+# Preserve archived run evidence byte-for-byte so SHA-256 remains portable.
+/runs/**/raw/* -text
+/runs/**/manifest.json text eol=lf
+/runs/**/SHA256SUMS text eol=lf

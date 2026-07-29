@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-07-27--2026-07-30-rtx5090",
+  "problem": "Find a prime p such that p divides 2 tetrated to infinity plus 3.",
+  "status": "manually_interrupted",
+  "factor_count": 0,
+  "public_rounded_frontier": "6000000000000000",
+  "coverage": {
+    "start_inclusive": "1100000000000",
+    "planned_end_exclusive": "10000000000000000",
+    "durable_prefix_end_exclusive": "6025580000000000",
+    "current_window_start": "6025580000000000",
+    "current_window_end_exclusive": "6025590000000000",
+    "next_m": "19918501",
+    "current_window_maximum_m": "29877750"
+  },
+  "checkpoint": {
+    "format": "cubic-form-exact-window-v2",
+    "p_window": "10000000000",
+    "q_limit": 10000,
+    "backend": {
+      "code": 4,
+      "name": "queue"
+    },
+    "tail_backend": {
+      "code": 2,
+      "name": "band32"
+    },
+    "exact_backend": {
+      "code": 2,
+      "name": "rough"
+    },
+    "tower_cache": 100000000,
+    "configured_tile_rows": "0",
+    "window_tiles": 3,
+    "value_capacity": 128000000,
+    "deduplicate_exact": false
+  },
+  "operations": {
+    "cpu_threads": 24,
+    "cpu_chunk": 8,
+    "checkpoint_seconds": 10,
+    "progress_seconds": 30,
+    "stop_on_factor": true
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "compute_capability": "sm_120",
+    "streaming_multiprocessors": 170
+  },
+  "timing": {
+    "started_at": "2026-07-27T08:10:28+08:00",
+    "last_log_write_at": "2026-07-30T03:11:11.823845991+08:00",
+    "checkpoint_write_at": "2026-07-30T03:11:34.199797021+08:00",
+    "elapsed_seconds_approx": "241266",
+    "safe_prefix_average_ginterval_per_second": 24.9703
+  },
+  "log_validation": {
+    "line_count": 8027,
+    "progress_line_count": 8018,
+    "found_factor_line_count": 0,
+    "nonzero_factor_counter_count": 0,
+    "cursor_regressions": 0,
+    "normal_exit_footer_present": false,
+    "newline_terminated": true,
+    "valid_utf8": true
+  },
+  "raw_artifacts": [
+    {
+      "path": "raw/search-1p1e12-to-1e16.log",
+      "bytes": 1876185,
+      "sha256": "98e4717164876f3a6d8825542b7a04f3888ca6fa78824f0e46f1d33d403f7b18"
+    },
+    {
+      "path": "raw/search-1p1e12-to-1e16.checkpoint",
+      "bytes": 135,
+      "sha256": "6639c38e68968e4cb02624377046eb0f8a5c5799bacaee2b36dbe3269ab4862d"
+    }
+  ],
+  "omitted_runtime_artifacts": [
+    {
+      "name": "search-1p1e12-to-1e16.lock",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "Empty flock anchor; contains no persistent lock state."
+    },
+    {
+      "name": "factors.txt",
+      "reason": "Did not exist because no factor was found."
+    }
+  ],
+  "provenance": {
+    "collected_at": "2026-07-30T03:21:44+08:00",
+    "transport": "SFTP from the original run host",
+    "remote_files_were_not_modified": true,
+    "binary_sha256": null,
+    "binary_sha256_note": "Not captured during this run."
+  }
+}

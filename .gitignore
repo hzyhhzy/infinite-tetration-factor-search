@@ -1,0 +1,23 @@
+/build/
+/build-*/
+/.vs/
+/.vscode/
+/.idea/
+
+*.o
+*.obj
+*.py[cod]
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Live run state at the repository root is ignored. Curated evidence under
+# runs/ is intentionally tracked.
+/*.checkpoint
+/*.checkpoint.tmp
+/*.log
+/*.lock
+/factors.txt
+
+.DS_Store
+Thumbs.db
